@@ -1,0 +1,5 @@
+export DJANGO_SUPERUSER_USERNAME=hoge
+export DJANGO_SUPERUSER_EMAIL=hoge@test.com
+export DJANGO_SUPERUSER_PASSWORD=hogehoge
+export EMAIL_HOST="localhost"
+export EMAIL_PORT=1025
