@@ -34,5 +34,17 @@ $ uv run ruff check --fix
 $ uv run mypy .
 ```
 
-# Mailpit
+### Mailpit
 http://localhost:8025/
+
+### 参考
+- [Django 公式ドキュメント Sending email](https://docs.djangoproject.com/en/5.2/topics/email/)
+- [DjangoからAmazon SES経由でメール送信する](https://dev.classmethod.jp/articles/sending-mail-from-django-through-amazon-ses/)¥
+- [django-ses/django-ses](https://github.com/django-ses/django-ses)
+
+### Memo
+- SES サンドボックスから本番環境に移行
+  - 送信ドメインを検証
+    - SES で表示されるIDをドメイン管理サービス(ex. Route53 ) に登録
+      - SESで表示されるIDは、 「 xxxx.com 」 を含んでいるが、レコード名にはドメイン名 「 xxxx.com 」はカットした部分を登録する
+      - SES 設定 ID で、DKIM、カスタム MAIL FROM ドメイン を有効化する

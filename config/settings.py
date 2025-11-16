@@ -112,7 +112,10 @@ STATIC_URL = "static/"
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
 # Mail
-EMAIL_BACKEND = "django.core.mail.backends.smtp.EmailBackend"
+# Mailpit
+# EMAIL_BACKEND = "django.core.mail.backends.smtp.EmailBackend"
+# Amazon SES
+EMAIL_BACKEND = "django_ses.SESBackend"
 
 EMAIL_HOST = os.getenv("EMAIL_HOST", "localhost")
 EMAIL_PORT = os.getenv("EMAIL_PORT", 1025)
